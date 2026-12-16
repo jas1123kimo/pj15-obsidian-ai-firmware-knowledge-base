@@ -1,0 +1,1 @@
+# pj15-obsidian-ai-firmware-knowledge-base
